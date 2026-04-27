@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Informe Verificadores — Abril 2026</title>
+  <style>
+    /* Highlight top/bottom 3 rows after sorting */
+    .top3{background: #e9fff0 !important; border-left: 4px solid #1D9E75;}
+    .bottom3{background: #fff6f6 !important; border-left: 4px solid #D85A30;}
+    .sort-indicator{font-size:12px;color:#334155;}
+
+    :root{--color-text-primary:#0f172a;--color-text-secondary:#475569;--color-border:#e6e9ef;--card-bg:#ffffff}
+    body{font-family: Arial, Helvetica, sans-serif; margin:18px; background: #f5f7fb; color:var(--color-text-primary)}
+    .container{max-width:1200px;margin:0 auto}
+    .header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+    h1{font-size:20px;margin:0}
+    .meta{color:var(--color-text-secondary);font-size:13px}
+    .card{background:var(--card-bg);border:1px solid var(--color-border);border-radius:10px;padding:14px;margin-bottom:14px}
+    .metrics{display:flex;gap:12px}
+    .metric{flex:1;padding:10px;border-radius:8px;background:#fbfdff;border:1px solid var(--color-border)}
+    .metric h3{margin:0;font-size:14px}
+    .metric p{margin:6px 0 0 0;font-size:18px;font-weight:600}
+    .charts{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:1000px){ .charts{grid-template-columns: 1fr 1fr} }
+    .table{width:100%;border-collapse:collapse;margin-top:8px}
+    .table th,.table td{border-bottom:1px solid #eef2f7;padding:8px;text-align:left;font-size:13px}
+    .small{font-size:12px;color:var(--color-text-secondary)}
+    .footer{font-size:12px;color:var(--color-text-secondary);margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>Informe — Verificadores activos (Abril 2026)</h1>
+        <div class="meta">Incluye: enfoque en Abril y evolución Ene–Abr (solo verif. activos, HT Unify excluido)</div>
+      </div>
+      <div class="meta">Generado: Abril 2026</div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <strong>Datos generales del departamento</strong>
+        <span class="small">Contexto para comparar a cada verificador con la media</span>
+      </div>
+      <div class="metrics">
+        <div class="metric"><h3>Abril — Total llamadas</h3><p>40,908</p></div>
+        <div class="metric"><h3>Abril — Deudafix HT</h3><p>568</p></div>
+        <div class="metric"><h3>Abril — % Deudafix HT</h3><p>1.39%</p></div>
+        <div class="metric"><h3>YTD (Ene–Abr) — % Deudafix HT</h3><p>1.53%</p></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <strong>Resumen ejecutivo (rápido)</strong>
+        <span class="small">Interactividad: tooltips muestran los 4 valores (Ene–Abr)</span>
+      </div>
+      <div class="metrics">
+        <div class="metric"><h3>Mes foco</h3><p>Abril 2026</p></div>
+        <div class="metric"><h3>Verificadores activos</h3><p>11</p></div>
+        <div class="metric"><h3>Observación</h3><p>Se respetó el mapeo de columnas por mes</p></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>Tabla resumida — Abril (valores clave)</strong>
+      <table class="table">
+        <thead>
+          <tr><th>Verificador</th><th>Nº llamadas (Abr)</th><th>% llamadas</th><th>Nº Deudafix HT (Abr)</th><th>% Deudafix HT (Abr)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Loredana Neicu</td><td>2,926</td><td>7.15%</td><td>61</td><td>2.08%</td></tr>
+          <tr><td>Fernando Eduardo Villacorta</td><td>2,558</td><td>6.25%</td><td>47</td><td>1.84%</td></tr>
+          <tr><td>Daniela Alejandra Tovar Gomez</td><td>4,251</td><td>10.39%</td><td>67</td><td>1.58%</td></tr>
+          <tr><td>Maria Garrido</td><td>4,142</td><td>10.13%</td><td>63</td><td>1.52%</td></tr>
+          <tr><td>Ariana Valentina Fonseca</td><td>5,268</td><td>12.88%</td><td>78</td><td>1.48%</td></tr>
+          <tr><td>Laura Perez Alonso</td><td>2,049</td><td>5.01%</td><td>27</td><td>1.32%</td></tr>
+          <tr><td>Raquel Arenas</td><td>5,558</td><td>13.59%</td><td>70</td><td>1.26%</td></tr>
+          <tr><td>Antonio Gonzalez Torres</td><td>3,599</td><td>8.80%</td><td>45</td><td>1.25%</td></tr>
+          <tr><td>Daniela Alejandra Alvis Pernia</td><td>2,198</td><td>5.37%</td><td>24</td><td>1.09%</td></tr>
+          <tr><td>Dinardo Teodovich</td><td>5,308</td><td>12.98%</td><td>55</td><td>1.04%</td></tr>
+          <tr><td>Luis Sanchez Garcia</td><td>3,051</td><td>7.46%</td><td>30</td><td>0.98%</td></tr>
+</tbody>
+      </table>
+    </div>
+
+    <div class="card charts">
+      <div>
+        <strong>Ranking Abril — % Deudafix HT</strong>
+        <div style="height:340px;" class="chart-box"><canvas id="barChart"></canvas></div>
+      </div>
+      <div>
+        <strong>Evolución Ene–Abr — % Deudafix HT</strong>
+        <div style="height:520px;" class="chart-box"><canvas id="lineChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card small">
+      <strong>Notas:</strong>
+      <ul>
+        <li>Las series usan las columnas reales por mes para cada verificador — por eso algunos verificadores muestran "-" en meses anteriores si no estaban en el roster.</li>
+        <li>HT Unify ha sido excluido del cómputo.</li>
+      </ul>
+    </div>
+
+    <div class="footer">Abacus AI — Informe generado automáticamente (puedes abrir este archivo en cualquier navegador para mantener la interactividad)</div>
+  </div>
+
+  <!-- Scripts: Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script>
+    // Data (precomputed)
+    const months = ['ENERO','FEBRERO','MARZO','ABRIL'];
+    const monthsShort = ['Ene','Feb','Mar','Abr'];
+    const series = {
+      'Loredana Neicu': [2.567496029645315,1.493848857644991,2.4459613196814565,2.0847573479152426],
+      'Fernando Eduardo Villacorta': [2.886529528865295,2.254149120634134,2.2806147744174514,1.8373729476153244],
+      'Daniela Alejandra Tovar Gomez': [1.639344262295082,1.2779035910708507,1.1738085136472918,1.5760997412373559],
+      'Maria Garrido': [2.021714713590416,1.9562511115063135,1.4065738821439147,1.521004345726702],
+      'Ariana Valentina Fonseca': [1.9996639220299108,1.5817733275286607,1.782260292898591,1.4806378132118452],
+      'Laura Perez Alonso': [null,null,null,1.3177159590043925],
+      'Raquel Arenas': [1.70407315045719,1.1403914316535675,0.9739130434782608,1.2594458438287155],
+      'Antonio Gonzalez Torres': [1.58311345646438,1.5490196078431373,1.456538762725137,1.2503473186996388],
+      'Daniela Alejandra Alvis Pernia': [null,null,null,1.0919017288444042],
+      'Dinardo Teodovich': [1.2528275622063685,1.2341615928912293,0.8784773060029283,1.0361718161266014],
+      'Luis Sanchez Garcia': [1.0532150776053215,1.4096725222294513,1.0795250089960418,0.983284169124877]
+    };
+
+    const names = Object.keys(series);
+    const aprilValues = names.map(n => {
+      const a = series[n][3]; return a===null?0:+a;
+    });
+
+    // Bar chart (horizontal) — ranking by April
+    const barPairs = names.map((n,i)=>({name:n,val:aprilValues[i]})).sort((a,b)=>b.val-a.val);
+    const barLabels = barPairs.map(d=>d.name);
+    const barData = barPairs.map(d=>d.val.toFixed(2));
+    const barColors = barData.map((v,i)=> i<3 ? '#1D9E75' : '#D85A30');
+
+    const barCtx = document.getElementById('barChart').getContext('2d');
+    new Chart(barCtx, {
+      type: 'bar',
+      data: { labels: barLabels, datasets: [{ data: barData, backgroundColor: barColors, borderRadius:6, barThickness:18 }] },
+      options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{ x:{ beginAtZero:true, ticks:{callback:v=>Number(v).toFixed(1)+'%'} }, y:{ ticks:{autoSkip:false} } } }
+    });
+
+    // Line chart (Ene-Abr) with tooltip showing 4 values
+    const colors = ['#1D9E75','#7F77DD','#D85A30','#378ADD','#BA7517','#4DA3A7','#E04F5F','#6FBF4A','#A05FD6','#8C5A3C','#5B6B7A'];
+    const datasets = names.map((n,i)=>({ label:n, data: series[n].map(v=> v===null?null:+(+v.toFixed(2))), borderColor:colors[i%colors.length], backgroundColor:colors[i%colors.length], pointBackgroundColor:'#fff', pointBorderColor:colors[i%colors.length], pointRadius:5, pointHoverRadius:7, borderWidth:3, tension:0.22, spanGaps:false, fill:false }));
+
+    const maxApr = Math.max.apply(null, aprilValues);
+    const lineCtx = document.getElementById('lineChart').getContext('2d');
+    new Chart(lineCtx, {
+      type: 'line',
+      data: { labels: months, datasets: datasets },
+      options: {
+        responsive:true, maintainAspectRatio:false,
+        interaction:{mode:'nearest',axis:'x',intersect:false},
+        plugins: {
+          tooltip: {
+            enabled:true, position:'nearest', displayColors:false,
+            callbacks: {
+              title: function(items){ return items && items.length? items[0].dataset.label : ''; },
+              label: function(){ return ''; },
+              afterBody: function(items){
+                if(!items||!items.length) return [];
+                const ds = items[0].dataset;
+                const arr = ds.data || [];
+                const lines = [];
+                for(let i=0;i<monthsShort.length;i++){
+                  const v = arr[i];
+                  lines.push(monthsShort[i]+': '+(v===null||v===undefined?'-':(Number(v).toFixed(2)+'%')));
+                }
+                return lines;
+              }
+            }
+          },
+          legend:{ position:'bottom' }
+        },
+        scales: {
+          x:{ grid:{display:false} },
+          y:{ min:0, max: Math.ceil((maxApr+0.6)*10)/10, ticks:{ callback:v=>Number(v).toFixed(1)+'%' } }
+        }
+      }
+    });
+  </script>
+
+<script>
+// Make the first table with class 'table' sortable by clicking headers
+(function(){
+  const table = document.querySelector('.table');
+  if(!table) return;
+  const ths = table.querySelectorAll('thead th');
+  const tbody = table.querySelector('tbody');
+  const getCellValue = (tr, idx) => {
+    const cell = tr.children[idx];
+    if(!cell) return '';
+    return cell.textContent.trim();
+  };
+
+  const parseValue = (v) => {
+    if(v === null || v === undefined) return '';
+    // remove thousands separators and percent sign
+    let s = v.replace(/,/g,'').replace(/%/g,'').trim();
+    // try parse float
+    if(s === '' || s === '-') return NaN;
+    const n = Number(s);
+    return isNaN(n) ? s.toLowerCase() : n;
+  };
+
+  const compare = (a,b,asc)=>{
+    // both numeric?
+    const aN = a;
+    const bN = b;
+    const aIsNum = typeof aN === 'number' && !isNaN(aN);
+    const bIsNum = typeof bN === 'number' && !isNaN(bN);
+    if(aIsNum && bIsNum) return asc ? aN - bN : bN - aN;
+    // fallback to string compare
+    const sa = String(aN);
+    const sb = String(bN);
+    if(sa < sb) return asc ? -1 : 1;
+    if(sa > sb) return asc ? 1 : -1;
+    return 0;
+  };
+
+  ths.forEach((th, idx) => {
+    th.style.cursor = 'pointer';
+    th.title = 'Clic para ordenar';
+    // append sort indicator
+    const indicator = document.createElement('span');
+    indicator.style.marginLeft = '8px';
+    indicator.className = 'sort-indicator';
+    th.appendChild(indicator);
+
+    let asc = false;
+    th.addEventListener('click', ()=>{
+      // determine values
+      const rows = Array.from(tbody.querySelectorAll('tr'));
+      const mapped = rows.map(tr => {
+        const raw = getCellValue(tr, idx);
+        return {tr: tr, val: parseValue(raw)};
+      });
+      // toggle
+      asc = !asc;
+      mapped.sort((x,y)=> compare(x.val, y.val, asc));
+      // reattach
+      mapped.forEach(m => tbody.appendChild(m.tr));
+      // update indicators
+      ths.forEach(h => { const s = h.querySelector('.sort-indicator'); if(s) s.textContent = ''; });
+      indicator.textContent = asc ? '▲' : '▼';
+    });
+  });
+})();
+</script>
+
+
+<script>
+// Highlight top 3 / bottom 3 rows based on the active sorted column
+(function(){
+  function parseCell(text){
+    if(!text) return NaN;
+    let s = text.replace(/,/g,'').replace(/%/g,'').trim();
+    if(s === '' || s === '-') return NaN;
+    const n = Number(s);
+    return isNaN(n) ? NaN : n;
+  }
+
+  function highlight(){
+    const table = document.querySelector('.table');
+    if(!table) return;
+    const tbody = table.querySelector('tbody');
+    if(!tbody) return;
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    rows.forEach(r=>{ r.classList.remove('top3','bottom3'); });
+
+    // find active sort column by checking the sort-indicator content
+    const ths = table.querySelectorAll('thead th');
+    let activeIdx = -1;
+    ths.forEach((th,i)=>{
+      const ind = th.querySelector('.sort-indicator');
+      if(ind && ind.textContent.trim() !== '') activeIdx = i;
+    });
+    if(activeIdx === -1) return; // nothing to highlight if no active sort
+
+    // map rows to numeric value in active column
+    const mapped = rows.map(r => ({ row: r, val: parseCell(r.children[activeIdx] ? r.children[activeIdx].textContent : '') }));
+    // filter out NaN values
+    const numeric = mapped.filter(m => !isNaN(m.val));
+    if(numeric.length === 0) return;
+    // sort descending to find top (highest) and ascending for bottom
+    numeric.sort((a,b)=> b.val - a.val);
+    const top = numeric.slice(0,3);
+    const bottom = numeric.slice(-3);
+    top.forEach(t => t.row.classList.add('top3'));
+    bottom.forEach(t => t.row.classList.add('bottom3'));
+  }
+
+  document.addEventListener('DOMContentLoaded', function(){
+    // initial highlight
+    highlight();
+    // attach listeners to headers: after click, re-run highlight with small delay
+    const table = document.querySelector('.table');
+    if(!table) return;
+    const ths = table.querySelectorAll('thead th');
+    ths.forEach(th => th.addEventListener('click', ()=> setTimeout(highlight, 60)));
+  });
+})();
+</script>
+
+</body>
+</html>
